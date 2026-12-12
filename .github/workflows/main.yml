@@ -5,9 +5,6 @@ on:
 jobs:
   build:
     runs-on: windows-latest
-    defaults:
-      run:
-        working-directory: BoardExamCountdown-Rust
     steps:
       - uses: actions/checkout@v4
       - name: Build
@@ -15,4 +12,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: BoardExamCountdown-exe
-          path: BoardExamCountdown-Rust/target/release/board-exam-countdown.exe
+          path: target/release/board-exam-countdown.exe
