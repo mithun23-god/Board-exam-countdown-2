@@ -1,0 +1,12 @@
+GET THE .EXE WITHOUT INSTALLING ANYTHING (uses free GitHub servers)
+
+1. Make a free account at github.com and click  +  ->  New repository  (any name, keep it Private, Create).
+2. On the new repo page click "uploading an existing file".
+3. Drag in EVERYTHING from this folder: Cargo.toml, src, build.bat, README.md and the hidden
+   ".github" folder (drag the folders themselves, not a zip). Click "Commit changes".
+   (If ".github" doesn't upload: click Add file -> Create new file, type  .github/workflows/build.yml
+    as the name, and paste in the contents of that file from this folder.)
+4. Click the "Actions" tab. A run called "Build exe" starts by itself and takes about 3 minutes.
+5. Click the finished run -> scroll to "Artifacts" -> download "BoardExamCountdown-exe" -> unzip -> your .exe.
+
+If the run shows a red X: open it, copy the red error text, and send it to Claude to fix.
